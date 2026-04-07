@@ -141,3 +141,26 @@ Depending on the executed workflow, the project can generate:
 - `log_analysis_results.csv`
 - `endpoint_access_heatmap.html`
 - `ip_requests_visualization.html`
+
+## 📷 Project Screenshots
+
+### P1
+![P1](Images/P1.png)
+
+### P2
+![P2](Images/p2.png)
+
+### P3
+![P3](Images/P3.png)
+
+### P4
+![P4](Images/P4.png)
+
+### P5
+![P5](Images/P5.png)
+
+### P6
+![P6](Images/P6.png)
+
+### P7
+![P7](Images/P7.png)
