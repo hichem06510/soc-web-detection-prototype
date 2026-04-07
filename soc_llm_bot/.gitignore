@@ -1,0 +1,16 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+soc_llm_bot/.env
+
+# generated outputs
+*.csv
+*.html
+comprehensive_soc_report.json
+comprehensive_log_report.json
+soc_analyst_report.txt

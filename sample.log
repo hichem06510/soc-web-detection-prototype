@@ -1,0 +1,91 @@
+192.168.1.10 - - [03/Dec/2024:10:12:34 +0000] "GET /home HTTP/1.1" 200 512
+203.0.113.5 - - [03/Dec/2024:10:12:35 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:12:36 +0000] "GET /about HTTP/1.1" 200 256
+172.16.0.15 - - [03/Dec/2024:10:12:38 +0000] "GET /products HTTP/1.1" 200 874
+203.0.113.5 - - [03/Dec/2024:10:12:39 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.10 - - [03/Dec/2024:10:12:41 +0000] "GET /contact HTTP/1.1" 200 301
+203.0.113.5 - - [03/Dec/2024:10:12:42 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:12:44 +0000] "POST /login HTTP/1.1" 200 188 "Login successful"
+203.0.113.5 - - [03/Dec/2024:10:12:45 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:12:46 +0000] "GET /dashboard HTTP/1.1" 200 1450
+203.0.113.5 - - [03/Dec/2024:10:12:48 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+172.16.0.15 - - [03/Dec/2024:10:12:49 +0000] "GET /pricing HTTP/1.1" 200 910
+203.0.113.5 - - [03/Dec/2024:10:12:51 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.50 - - [03/Dec/2024:10:12:52 +0000] "GET /home HTTP/1.1" 200 512
+203.0.113.5 - - [03/Dec/2024:10:12:54 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+172.16.0.15 - - [03/Dec/2024:10:12:55 +0000] "GET /api/profile HTTP/1.1" 200 642
+192.168.1.50 - - [03/Dec/2024:10:12:58 +0000] "GET /products HTTP/1.1" 200 874
+203.0.113.5 - - [03/Dec/2024:10:12:58 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+203.0.113.5 - - [03/Dec/2024:10:13:03 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:13:04 +0000] "GET /settings HTTP/1.1" 200 1204
+45.33.12.9 - - [03/Dec/2024:10:13:06 +0000] "GET /admin HTTP/1.1" 403 64 "Forbidden"
+45.33.12.9 - - [03/Dec/2024:10:13:08 +0000] "GET /wp-login HTTP/1.1" 404 72 "Not found"
+192.168.1.10 - - [03/Dec/2024:10:13:09 +0000] "GET /help HTTP/1.1" 200 421
+45.33.12.9 - - [03/Dec/2024:10:13:10 +0000] "GET /phpmyadmin HTTP/1.1" 404 72 "Not found"
+45.33.12.9 - - [03/Dec/2024:10:13:12 +0000] "GET /backup HTTP/1.1" 403 64 "Forbidden"
+198.51.100.77 - - [03/Dec/2024:10:13:14 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+45.33.12.9 - - [03/Dec/2024:10:13:15 +0000] "GET /config HTTP/1.1" 403 64 "Forbidden"
+45.33.12.9 - - [03/Dec/2024:10:13:17 +0000] "GET /server-status HTTP/1.1" 403 64 "Forbidden"
+192.168.1.10 - - [03/Dec/2024:10:13:18 +0000] "GET /dashboard HTTP/1.1" 200 1450
+198.51.100.77 - - [03/Dec/2024:10:13:19 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+45.33.12.9 - - [03/Dec/2024:10:13:21 +0000] "GET /cgi-bin/test HTTP/1.1" 404 72 "Not found"
+172.16.0.15 - - [03/Dec/2024:10:13:22 +0000] "POST /checkout HTTP/1.1" 500 96 "Internal server error"
+198.51.100.77 - - [03/Dec/2024:10:13:24 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:13:25 +0000] "GET /orders HTTP/1.1" 200 998
+45.33.12.9 - - [03/Dec/2024:10:13:26 +0000] "GET /api/internal HTTP/1.1" 403 64 "Forbidden"
+192.168.1.50 - - [03/Dec/2024:10:13:28 +0000] "GET /favicon.ico HTTP/1.1" 404 43 "Not found"
+198.51.100.77 - - [03/Dec/2024:10:13:30 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+45.33.12.9 - - [03/Dec/2024:10:13:31 +0000] "GET /admin/login HTTP/1.1" 403 64 "Forbidden"
+10.0.0.2 - - [03/Dec/2024:10:13:32 +0000] "GET /api/orders HTTP/1.1" 200 1102
+172.16.0.15 - - [03/Dec/2024:10:13:34 +0000] "GET /checkout HTTP/1.1" 200 512
+198.51.100.77 - - [03/Dec/2024:10:13:36 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.10 - - [03/Dec/2024:10:13:39 +0000] "GET /logout HTTP/1.1" 200 112
+198.51.100.77 - - [03/Dec/2024:10:13:43 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+10.0.0.2 - - [03/Dec/2024:10:13:46 +0000] "GET /home HTTP/1.1" 200 512
+172.16.0.15 - - [03/Dec/2024:10:13:49 +0000] "GET /support HTTP/1.1" 200 377
+203.0.113.200 - - [03/Dec/2024:10:13:54 +0000] "GET /admin HTTP/1.1" 403 64 "Forbidden"
+203.0.113.200 - - [03/Dec/2024:10:13:57 +0000] "GET /admin/users HTTP/1.1" 403 64 "Forbidden"
+203.0.113.200 - - [03/Dec/2024:10:14:00 +0000] "GET /admin/config HTTP/1.1" 403 64 "Forbidden"
+203.0.113.200 - - [03/Dec/2024:10:14:03 +0000] "GET /api/export HTTP/1.1" 403 64 "Forbidden"
+198.51.100.23 - - [03/Dec/2024:10:14:06 +0000] "POST /register HTTP/1.1" 200 128 "Account created"
+198.51.100.23 - - [03/Dec/2024:10:14:09 +0000] "POST /login HTTP/1.1" 200 188 "Login successful"
+198.51.100.23 - - [03/Dec/2024:10:14:12 +0000] "GET /dashboard HTTP/1.1" 200 1450
+10.10.10.8 - - [03/Dec/2024:10:14:16 +0000] "GET /health HTTP/1.1" 200 32
+10.10.10.8 - - [03/Dec/2024:10:14:19 +0000] "GET /metrics HTTP/1.1" 403 64 "Forbidden"
+10.10.10.8 - - [03/Dec/2024:10:14:22 +0000] "GET /metrics HTTP/1.1" 403 64 "Forbidden"
+10.10.10.8 - - [03/Dec/2024:10:14:25 +0000] "GET /metrics HTTP/1.1" 403 64 "Forbidden"
+192.168.1.10 - - [03/Dec/2024:10:14:29 +0000] "GET /profile HTTP/1.1" 200 622
+10.0.0.2 - - [03/Dec/2024:10:14:32 +0000] "GET /notifications HTTP/1.1" 200 431
+172.16.0.15 - - [03/Dec/2024:10:14:35 +0000] "GET /api/profile HTTP/1.1" 200 642
+198.18.0.66 - - [03/Dec/2024:10:14:44 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.50 - - [03/Dec/2024:10:14:45 +0000] "GET /home HTTP/1.1" 200 512
+198.18.0.66 - - [03/Dec/2024:10:14:47 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+198.18.0.66 - - [03/Dec/2024:10:14:50 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.50 - - [03/Dec/2024:10:14:51 +0000] "GET /products HTTP/1.1" 200 874
+198.18.0.66 - - [03/Dec/2024:10:14:53 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+198.18.0.66 - - [03/Dec/2024:10:14:56 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.50 - - [03/Dec/2024:10:14:57 +0000] "GET /cart HTTP/1.1" 200 533
+198.18.0.66 - - [03/Dec/2024:10:14:59 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+198.18.0.66 - - [03/Dec/2024:10:15:02 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+192.168.1.50 - - [03/Dec/2024:10:15:03 +0000] "POST /checkout HTTP/1.1" 200 640 "Checkout complete"
+198.18.0.66 - - [03/Dec/2024:10:15:05 +0000] "POST /login HTTP/1.1" 401 128 "Invalid credentials"
+45.33.12.9 - - [03/Dec/2024:10:15:09 +0000] "GET /robots.txt HTTP/1.1" 200 87
+203.0.113.200 - - [03/Dec/2024:10:15:14 +0000] "GET /backup.zip HTTP/1.1" 404 72 "Not found"
+10.0.0.2 - - [03/Dec/2024:10:15:20 +0000] "GET /dashboard HTTP/1.1" 200 1450
+172.16.0.15 - - [03/Dec/2024:10:15:24 +0000] "GET /reports HTTP/1.1" 200 802
+198.51.100.23 - - [03/Dec/2024:10:15:30 +0000] "GET /logout HTTP/1.1" 200 112
+10.10.10.8 - - [03/Dec/2024:10:15:34 +0000] "GET /health HTTP/1.1" 200 32
+
+198.51.100.150 - - [03/Dec/2024:10:15:20 +0000] "GET /search?q=%27%20OR%201%3D1-- HTTP/1.1" 403 210 "Blocked suspicious query"
+198.51.100.150 - - [03/Dec/2024:10:15:24 +0000] "GET /products?filter=union%20select%20username,password HTTP/1.1" 403 230 "Blocked suspicious query"
+198.51.100.150 - - [03/Dec/2024:10:15:28 +0000] "GET /reports?id=1%20UNION%20SELECT%20NULL HTTP/1.1" 403 225 "Blocked suspicious query"
+203.0.113.88 - - [03/Dec/2024:10:15:35 +0000] "GET /search?q=%3Cscript%3Ealert(1)%3C/script%3E HTTP/1.1" 404 190 "Suspicious payload"
+203.0.113.88 - - [03/Dec/2024:10:15:39 +0000] "GET /profile?name=%3Csvg%20onload%3Dalert(1)%3E HTTP/1.1" 404 188 "Suspicious payload"
+203.0.113.88 - - [03/Dec/2024:10:15:43 +0000] "GET /feedback?msg=javascript:alert(1) HTTP/1.1" 403 176 "Suspicious payload"
+192.0.2.77 - - [03/Dec/2024:10:15:50 +0000] "GET /download?file=../../etc/passwd HTTP/1.1" 403 240 "Blocked traversal"
+192.0.2.77 - - [03/Dec/2024:10:15:54 +0000] "GET /assets?path=%2e%2e%2f%2e%2e%2fwin.ini HTTP/1.1" 403 241 "Blocked traversal"
+192.0.2.77 - - [03/Dec/2024:10:15:58 +0000] "GET /view?template=../../../../etc/passwd HTTP/1.1" 404 239 "Blocked traversal"
+203.0.113.190 - - [03/Dec/2024:10:16:05 +0000] "GET /api/run?cmd=id HTTP/1.1" 403 205 "Command injection pattern"
+203.0.113.190 - - [03/Dec/2024:10:16:09 +0000] "GET /status?exec=whoami HTTP/1.1" 403 206 "Command injection pattern"
+203.0.113.190 - - [03/Dec/2024:10:16:13 +0000] "GET /debug?x=1;cat/etc/passwd HTTP/1.1" 404 207 "Command injection pattern"
+
