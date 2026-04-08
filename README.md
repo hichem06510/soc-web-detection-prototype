@@ -94,13 +94,31 @@ A **Gemini-based SOC assistant** is integrated to support analysts by:
 ## 🗂️ Project Structure
 
 ```bash
-main.py
-threat_detection.py
-utils.py
-dashboard.py
+images/
+├── P1.png
+└── P2.png
+├── P3.png
+└── P4.png
+├── P5.png
+└── P6.png
+├── P7.png
+└── P8.png
+├── P9.png
+└── P10.png
+
 soc_llm_bot/
 ├── soc_chat_tools.py
 └── soc_gemini_bot.py
+
+dashboard.py
+loganalyzer
+main.py 
+README.md
+sample.log
+threat_detection.py
+utils.py
+visualization.py
+
 ```
 
 ## ⚡ Installation
@@ -164,3 +182,13 @@ Depending on the executed workflow, the project can generate:
 
 ### P7
 ![P7](Images/P7.png)
+
+### P8
+![P8](Images/P8.png)
+
+### P9
+![P9](Images/P9.png)
+
+### P10
+![P10](Images/P10.png)
+
